@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A6C1,100:7B2CBF&height=140&section=header&text=Siva%20Saradhe&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Siva Saradhe" />
+<img src="./banner.svg" width="100%" alt="Siva Saradhe" />
 
-### Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="waving hand" /> Driven by curiosity, powered by code.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=2000&color=E75480&center=true&vCenter=true&width=700&height=40&lines=Hi+%F0%9F%91%8B+Driven+by+curiosity%2C+powered+by+code." alt="Hi, driven by curiosity, powered by code." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=E75480&center=true&vCenter=true&width=600&lines=Data+scientist;Backend+%7C+AI+%26+ML+%7C+Python;Code.+Learn.+Repeat." alt="Typing headline" />
 
