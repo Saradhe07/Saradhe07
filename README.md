@@ -9,8 +9,7 @@
 <img src="https://media.giphy.com/media/IoN96AXZkuEjE9XhQK/giphy.gif" width="380" alt="Rapunzel from Tangled, excited" />
 
 <p>
-  <a href="https://www.linkedin.com/in/sivasaradhe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://discord.com/users/saradhe_0707"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.linkedin.com/in/sivasaradhe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <a href="mailto:rsivasaradhe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -24,13 +23,18 @@
   <tr>
     <td width="62%" valign="middle">
 
-A lifelong learner building skills, shipping projects and growing toward a career as a Python developer and software engineer.
+Once upon a time, a girl painted her dreams on the tower walls, until she discovered she could bring them to life with code. 🎨
 
-- 🐍 **Focus:** Python and backend development
-- 🤖 **Interests:** artificial intelligence, machine learning and data-driven solutions
-- 🧩 **Practising:** data structures and algorithms to sharpen problem solving
-- 🤝 **Values:** teamwork, knowledge sharing and practical solutions with real-world impact
-- 🌸 **Goal:** to grow into an independent, confident and successful woman in technology
+A little like Rapunzel — endlessly curious, creatively ambitious, occasionally tangled in overthinking, but always eager to discover what lies beyond the familiar.
+
+- 📜 **My unfolding story** — A lifelong learner exploring the intersection of technology, creativity and intelligence
+- 🦎 **My Pascal** — Python, my companion through experiments and endless debugging
+- 🏮 **My floating lanterns** — Artificial intelligence, machine learning, deep learning and computer vision
+- 🎨 **My canvas** — Building intelligent applications with a touch of creativity and beautiful design
+- 🍳 **My secret weapon** — Problem-solving, persistence and the courage to start again
+- 🌸 **My magic flower** — Turning everyday challenges into creative, intelligent and meaningful solutions
+
+✨ *Still untangling my code, my thoughts and occasionally my life.* 🏮
 
   </td>
     <td width="38%" align="center" valign="middle">
@@ -90,7 +94,7 @@ A lifelong learner building skills, shipping projects and growing toward a caree
 ## ✍️ Random dev quote
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Random dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" height="250" alt="Random dev quote" />
 </div>
 
 ## 🤝 Let's connect
@@ -107,8 +111,7 @@ A lifelong learner building skills, shipping projects and growing toward a caree
 Open to internships, collaborations and conversations about Python, backend and AI.
 
 📧 [rsivasaradhe@gmail.com](mailto:rsivasaradhe@gmail.com)<br />
-💼 [LinkedIn](https://www.linkedin.com/in/sivasaradhe)<br />
-🎮 [Discord](https://discord.com/users/saradhe_0707)
+💼 [LinkedIn](https://www.linkedin.com/in/sivasaradhe)
 
   </td>
   </tr>
